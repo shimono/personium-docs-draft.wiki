@@ -2,7 +2,7 @@
 
 　An open-source PDS (Personal Data Store) development community.
 
-## Mission
+## Our Mission
  
   We do not think current form of computing, data-data flow is optimal for human society.
   It should be a common interest for all the human society to create an existence using the power of IT to support individual human information processing ability, that is, reception, recognition, memory, integration, analysis and expression of the information. 
@@ -11,17 +11,17 @@
   Such IT for the human society, should not be put under the control of single corporate or individual, but be shared and co-created using the knowledge of many individual or corporate entities. For that to happen, that cloud technology should be open to everyone over the world.
   Our mission is to develop and keep evolving such software, grow and nourish the application ecosystem based on it. 
 
-## Goal
+## Our Goal
 
-  Our goal is to form the World scale Web of PDS's.  Preferrablly with our PDS implementation "Personium" playing significant role just as a web server implementation Apache did when forming WWW (World Wide Web).
+  Our goal is to form the World scale Web of PDS's.  Preferrably with our PDS implementation "Personium" playing significant role just as a web server implementation Apache did when forming WWW (World Wide Web).
 
 ## Action plan
 
-  Our Action Plan is diveded into the following tracks.
+  Our Action Plan is divided into the following tracks.
 
 1. Continuous upgrade of server core.
      - Functional upgrade: Event-Triggered processing, Data Signature, etc..
-     - NonFunctional upgrade :  Security, Privacy, ease of use, performace
+     - Non-Functional upgrade:  Security, Privacy, ease of use, performance
 
 2. Document Enrichment for various types of users.
      - End-users 
